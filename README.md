@@ -1,4 +1,4 @@
-URL:https://github.com/Nico-789/Task-Manager
+https://roadmap.sh/projects/task-tracker
 # 📝 Task Manager CLI
 
 Una aplicación de consola (CLI) sencilla y eficiente diseñada en Python para gestionar y organizar tus tareas pendientes del día a día directamente desde la terminal. Una solución práctica y minimalista enfocada en mantener la productividad sin distracciones visuales.
